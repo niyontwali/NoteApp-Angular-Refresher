@@ -1,1 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Roboto", "Helvetica Neue", sans-serif;
+  --color-primary: #151b23;
+  --color-secondary: #202830;
+  --color-tertiary: #4d5662;
+  --color-error: #dc2626;
+  --color-background: #151b23; 
+  --color-text: #e2e8f0;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-display);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    @apply text-base leading-relaxed;
+  }
+
+  h1 {
+    @apply text-4xl font-bold ;
+  }
+
+  h2 {
+    @apply text-3xl font-semibold ;
+  }
+
+  h3 {
+    @apply text-2xl font-medium ;
+  }
+
+  a {
+    @apply  hover:underline;
+  }
+
+  button {
+    @apply bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition-colors;
+  }
+}

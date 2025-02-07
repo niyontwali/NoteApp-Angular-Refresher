@@ -1,0 +1,39 @@
+<main class="min-h-screen p-6 md:p-10 bg-primary flex items-center justify-center">
+  <div class="w-full max-w-md">
+    <h1 class="mb-8 text-center">Login</h1>
+
+    <form (ngSubmit)="handleSubmit()" class="bg-secondary p-6 rounded-2xl border border-tertiary transition-all">
+      <input
+        type="email"
+        placeholder="Email"
+        required
+        [(ngModel)]="email"
+        name="email"
+        class="w-full mb-4 bg-transparent border border-tertiary py-3 px-4 rounded-xl outline-none focus:border-white transition-all duration-700 font-medium"
+      />
+
+      <input
+        type="password"
+        placeholder="Password"
+        required
+        [(ngModel)]="password"
+        name="password"
+        class="w-full mb-4 bg-transparent border border-tertiary py-3 px-4 rounded-xl outline-none focus:border-white transition-all duration-700 font-medium"
+      />
+
+      <button
+        type="submit"
+        class="w-full bg-primary py-3 px-6 rounded-xl flex items-center justify-center gap-2 transition-all disabled:opacity-70 disabled:cursor-not-allowed"
+      >
+        <span>Login</span>
+      </button>
+
+      <div class="mt-6 text-center">
+        <a [routerLink]="['/signup']" class="text-white/60 hover:text-white transition-colors inline-flex items-center gap-2">
+          Don't have an account? Sign up
+          <mat-icon>arrow_forward</mat-icon>
+        </a>
+      </div>
+    </form>
+  </div>
+</main>
